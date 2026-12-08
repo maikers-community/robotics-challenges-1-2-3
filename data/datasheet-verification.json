@@ -1,0 +1,232 @@
+{
+  "robots": [
+    {
+      "model": "KUKA KR 40 PA",
+      "payload_kg": 40,
+      "reach_mm": 2091,
+      "mass_kg": null,
+      "axes": 4,
+      "cycle_benchmark": "KUKA page claims 'working speed of up to 56 cycles per minute'; no payload/pallet-geometry conditions stated",
+      "max_tcp_speed_mps": null,
+      "source_url": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/kr-40-pa",
+      "confidence": "partly",
+      "note": "Payload 40 kg, reach 2091 mm and 4 axes confirmed on the KUKA product page. Robot mass not shown in the retrieved page text (datasheet PDF not fetched). The 56 cycles/min figure is a marketing statement without stated test conditions; do not treat it as a 400/2000/400 benchmark."
+    },
+    {
+      "model": "KUKA KR 120 R3200 PA",
+      "payload_kg": 120,
+      "reach_mm": 3195,
+      "mass_kg": 1075,
+      "axes": 5,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": null,
+      "source_url": "https://wtp.hoechsmann.com/lexikon/pdf/kuk_kr_120_r3200_pa_2019_en.pdf",
+      "confidence": "confirmed",
+      "note": "KUKA datasheet (hosted by a reseller): max reach 3195 mm, rated payload 120 kg, weight approx. 1075 kg, 'Number of axes 5', rated supplementary load 50 kg on arm. Same figures in the robots.com copy: https://assets.robots.com/robots/KUKA/Palletizing/KUKA_KR_120_R3200_PA_Datasheet.pdf. Note the datasheet lists 5 axes, not 4. No cycle benchmark published in the datasheet."
+    },
+    {
+      "model": "ABB IRB 460",
+      "payload_kg": 110,
+      "reach_mm": 2400,
+      "mass_kg": 925,
+      "axes": 4,
+      "cycle_benchmark": "up to 2,190 cycles/h with a 60 kg load (ABB product page; pallet-motion geometry not stated on the page)",
+      "max_tcp_speed_mps": null,
+      "source_url": "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-460",
+      "confidence": "partly",
+      "note": "ABB page: reach 2.4 m, payload 110 kg, 4-axis, up to 2,190 cycles/h at 60 kg. ABB OmniCore product specification rev G (https://library.e.abb.com/public/20e0cee7852a4113a768d43f7bc0dda7/3HAC081954%20PS%20IRB%20460%20on%20OmniCore-en.pdf) confirms 110 kg / 2.4 m / 4 axes but removed the weight line from the pages read; mass 925 kg comes only from a third-party listing (https://atlas.birdwave.io/products/abb-irb-460-110-2-4), so unverified against ABB. Verify mass in the ABB data sheet ROB0206EN_A or the product manual."
+    },
+    {
+      "model": "ABB IRB 660-180/3.15",
+      "payload_kg": 180,
+      "reach_mm": 3150,
+      "mass_kg": 1750,
+      "axes": 4,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": null,
+      "source_url": "https://cdn.pennair.com/media/2023/11/3HAC081955-PS-IRB-660-on-OmniCore-en.pdf",
+      "confidence": "confirmed",
+      "note": "ABB product specification 3HAC081955 (OmniCore, hosted by a reseller): IRB 660 handling capacity 180 kg, reach 3.15 m, weight 1,750 kg (same for the 250 kg variant), 4 axes. Cycle benchmark not in the pages read (document has 56 pages, 12 read)."
+    },
+    {
+      "model": "FANUC M-410iC/110",
+      "payload_kg": 110,
+      "reach_mm": 2403,
+      "mass_kg": 1030,
+      "axes": 4,
+      "cycle_benchmark": "2200 cycles/h (secondary: Scribd copy of FANUC flyer; conditions not verified)",
+      "max_tcp_speed_mps": null,
+      "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/m-410iC-110-datasheet.pdf?preview",
+      "confidence": "confirmed",
+      "note": "FANUC America datasheet: 110 kg at wrist, reach 2403 mm, 4 controlled axes, mechanical weight 1030 kg, repeatability +/-0.05 mm. The 2200 cycles/h comes from a search snippet of https://www.scribd.com/document/670457013/M-410iC110-Flyer-EN and was not checked against FANUC; payload and pallet geometry for that figure unknown."
+    },
+    {
+      "model": "FANUC M-410iC/185",
+      "payload_kg": 185,
+      "reach_mm": 3143,
+      "mass_kg": 1600,
+      "axes": 4,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": null,
+      "source_url": "https://www.fanucamerica.com/uploads/files/data-sheets/m-410ic-185-datasheet.pdf?preview",
+      "confidence": "confirmed",
+      "note": "FANUC America datasheet: 185 kg at wrist, reach 3143 mm, 4 axes, mechanical weight 1600 kg (1330 kg shown in brackets, 'no pedestal' variant)."
+    },
+    {
+      "model": "FANUC CRX-25iA",
+      "payload_kg": 25,
+      "reach_mm": 1889,
+      "mass_kg": 135,
+      "axes": 6,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": 1.0,
+      "source_url": "https://crx.fanuc.eu/wp-content/uploads/2022/07/MDS-04893-EN-1.pdf",
+      "confidence": "confirmed",
+      "note": "FANUC Europe datasheet MDS-04893-EN: 25 kg at wrist, reach 1889 mm, 6 axes, mechanical weight 135 kg, max linear speed 1000 mm/s (2000 mm/s in high speed mode), IP67, repeatability +/-0.05 mm. Third-party pages mention up to 30 kg payload in some configurations; not verified."
+    },
+    {
+      "model": "Universal Robots UR10e",
+      "payload_kg": 12.5,
+      "reach_mm": 1300,
+      "mass_kg": 33.5,
+      "axes": 6,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": 4,
+      "source_url": "https://www.universal-robots.com/media/1807466/ur10e_e-series_datasheets_web.pdf",
+      "confidence": "confirmed",
+      "note": "UR datasheet: payload 12.5 kg, reach 1300 mm, weight incl. cable 33.5 kg, max TCP speed 4 m/s, 6 rotating joints. Control box weighs 12 kg separately."
+    },
+    {
+      "model": "Universal Robots UR20",
+      "payload_kg": 20,
+      "reach_mm": 1750,
+      "mass_kg": 64,
+      "axes": 6,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": 5,
+      "source_url": "https://www.universal-robots.com/media/1824603/ur20_data_sheet.pdf",
+      "confidence": "confirmed",
+      "note": "UR20 datasheet (updated Dec 2024): payload 20 kg (25 kg with boundary conditions per manual), reach 1750 mm, weight incl. cable 64 kg, max TCP speed 5 m/s."
+    },
+    {
+      "model": "Universal Robots UR30",
+      "payload_kg": 30,
+      "reach_mm": 1300,
+      "mass_kg": 63.5,
+      "axes": 6,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": 4,
+      "source_url": "https://www.universal-robots.com/products/ur-series/",
+      "confidence": "confirmed",
+      "note": "UR Series page: payload 30 kg (extended payload 35 kg, tool pointing down), reach 1300 mm, weight 63.5 kg, max TCP speed 4 m/s. Separate UR30 datasheet PDF not fetched."
+    },
+    {
+      "model": "Yaskawa MPL80II",
+      "payload_kg": 80,
+      "reach_mm": 2061,
+      "mass_kg": 550,
+      "axes": 5,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": null,
+      "source_url": "https://autoline.nz/wp-content/uploads/2019/10/Flyer_Robot_MPL80II_E_05.2017.pdf",
+      "confidence": "confirmed",
+      "note": "Yaskawa Europe flyer (05.2017, hosted by a dealer): 'versatile and powerful 5-axis MOTOMAN MPL80 II', controlled axes 5, max payload 80 kg, max working range R 2061 mm, vertical reach 3291 mm, weight 550 kg, repeatability +/-0.07 mm. Axis count is 5, not 4. Flyer table also prints 'Power supply 400 kVA', which looks like a typo in the flyer; irrelevant here."
+    },
+    {
+      "model": "Yaskawa MPL160II",
+      "payload_kg": 160,
+      "reach_mm": 3159,
+      "mass_kg": 1700,
+      "axes": 4,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": null,
+      "source_url": "https://www.yaskawa.eu.com/robotics/robots/palletizing/productdetail/product/mpl160ii_740",
+      "confidence": "confirmed",
+      "note": "Yaskawa Europe product page: 4 axes, payload 160 kg, max working range 3159 mm, weight 1700 kg, repeatability 0.5 mm, achievable stacking height over 2600 mm. An older US flyer (https://cdn2.hubspot.net/hubfs/366775/Robots/MPL160II.pdf) snippet shows '3,024 mm' next to the payload, possibly a different reach definition; not resolved."
+    },
+    {
+      "model": "Doosan Robotics H2515",
+      "payload_kg": 25,
+      "reach_mm": 1500,
+      "mass_kg": 77,
+      "axes": 6,
+      "cycle_benchmark": null,
+      "max_tcp_speed_mps": 1.0,
+      "source_url": "https://manual.doosanrobotics.com/en/user-manual/3.7.0/1-m-h-series/robot-specifications",
+      "confidence": "confirmed",
+      "note": "Doosan user manual V3.7: H2515 weight 77 kg, payload 25 kg, max work radius 1500 mm, 6 axes, max TCP speed 'over 1 m/s' (exact figure not published; 1.0 is the stated lower bound), repeatability +/-0.1 mm, IP54, floor only. A third-party listing (encycam.com) says 72 kg; the manufacturer manual says 77 kg."
+    }
+  ],
+  "grippers": [
+    {
+      "model": "OnRobot VGP20",
+      "type": "electric vacuum gripper (palletizing)",
+      "mass_kg": 2.55,
+      "max_payload_kg": 20,
+      "dimensions": "264 x 184 x 92 mm; optional high-payload bracket adds 0.475 kg",
+      "source_url": "https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf",
+      "confidence": "confirmed",
+      "note": "OnRobot datasheet v1.7: payload typical 10 kg for standard cardboard, max 20 kg only with low accelerations (0.2 g added to 1 g) and high-payload bracket; vacuum 5-60 percent (-0.05 to -0.607 bar). Use 10 kg as the planning value for cardboard cases."
+    },
+    {
+      "model": "OnRobot VG10",
+      "type": "electric vacuum gripper, adjustable arms, 2 channels",
+      "mass_kg": 1.62,
+      "max_payload_kg": 15,
+      "dimensions": null,
+      "source_url": "https://onrobot.com/en/products/vg10-vacuum-gripper",
+      "confidence": "confirmed",
+      "note": "OnRobot product page: gripper weight 1.62 kg, maximum payload 15 kg, rated payload 10 kg, max vacuum 80 percent, air flow 12 L/min, IP54. Dimensions depend on arm configuration and were not retrieved (datasheet v2.6: https://onrobot.com/storage/datasheets/vg10/datasheet_vg10_v2.6_en.pdf)."
+    },
+    {
+      "model": "OnRobot 2FGP20",
+      "type": "electric 2-finger parallel gripper with integrated vacuum cup (palletizing)",
+      "mass_kg": 3.7,
+      "max_payload_kg": 20,
+      "dimensions": "stroke 260 mm; max grip force 400 N; overall dimensions not retrieved",
+      "source_url": "https://onrobot.com/en/products/2fgp20-palletizer-gripper",
+      "confidence": "confirmed",
+      "note": "OnRobot product page: payload 20 kg, base unit weight 3.7 kg (excludes fingertips/arms), grip speed 16-180 mm/s, IP54. Datasheet v1.9: https://onrobot.com/storage/datasheets/2fgp20/datasheet_2fgp20_v1.9_en.pdf (not read)."
+    },
+    {
+      "model": "Schmalz ROB-SET FXCB UR SPB2 (area gripper FXCB, art. 10.01.43.00128)",
+      "type": "vacuum area gripper for cobots, 15 suction cells",
+      "mass_kg": 2.2,
+      "max_payload_kg": null,
+      "dimensions": "L 297 x B 123.2 x H 158 mm (overall incl. cable/fittings L1 331 mm)",
+      "source_url": "https://media.schmalz.com/MAM_Library/Dokumente/Datenblatt_Artikel/1/100/10014300128/0d9b7057c723_Datasheet_Article_10.01.43.00128_en-EN.pdf",
+      "confidence": "partly",
+      "note": "Article datasheet gives weight 2.2 kg, 15 cells, max suction rate 525.9 l/min, lift capacity vertical 80 N and horizontal 350 N; no payload in kg is stated, so max_payload_kg left null. Other FXCB sizes exist (Schmalz FXCB product page lists several); this is only the UR set with 15 cells."
+    },
+    {
+      "model": "Schmalz FMP-S-SVK 640 3R18 O10O10 F G32 (area gripper FMP, art. 10.01.38.03426)",
+      "type": "vacuum area gripper (industrial, foam, 99 suction cells, for external vacuum generator)",
+      "mass_kg": 3.5,
+      "max_payload_kg": null,
+      "dimensions": "L 640 x B 130 mm, H 70 mm (mounting length L2 600 mm)",
+      "source_url": "https://www.schmalz.com/en-us/products/automation-743270/vacuum-grippers-746238/gripping-systems-and-end-of-arm-tooling-eoat-746240/vacuum-area-gripping-system-fxp-fmp-306396/area-gripping-systems-fmp-306446/10.01.38.03426",
+      "confidence": "partly",
+      "note": "Datasheet gives weight 3.5 kg, suction force 820 N at -250 mbar (wooden board, fully covered), required suction capacity 450 l/min; no payload in kg stated. This is a 640 x 130 mm strip, not a 600-800 mm square area gripper, and is a phase-out item (orderable until 12/1/2027, successor family FA-X / FA-M). A full-size FXP/FMP in the 600-800 mm class was not retrieved."
+    },
+    {
+      "model": "Piab Kenos KCS (110 x 110 mm foam, 1 x SX42 ejector)",
+      "type": "vacuum foam area gripper for cobots (compressed-air ejector)",
+      "mass_kg": 0.623,
+      "max_payload_kg": null,
+      "dimensions": "110 x 110 mm foam surface; body 110 x 30 x 47 mm (A x B x C); foam height 30 mm",
+      "source_url": "https://www.automates.be/wp-content/uploads/2020/03/Data-sheet.pdf",
+      "confidence": "partly",
+      "note": "Piab datasheet copy hosted by a distributor: weight 623 g, max feed pressure 0.7 MPa, grip force 81 N at -30 kPa to 217 N at -80 kPa. No kg payload given, so left null. Piab's own page: https://www.piab.com/en-us/kenos-vacuum-gripping-systems/collaborative-grippers-by-kenos/kcs-cobot-gripper/kenos--kcs. KVG (larger palletizing gripper) not retrieved."
+    },
+    {
+      "model": "Piab Kenos KSG (sack gripper)",
+      "type": "vacuum foam sack/bag gripper for palletizing",
+      "mass_kg": null,
+      "max_payload_kg": null,
+      "dimensions": null,
+      "source_url": "https://www.piab.com/en-us/kenos-vacuum-gripping-systems/vacuum-sac-grippers/ksg",
+      "confidence": "not_found",
+      "note": "Piab series page confirms KSG for sacks of different shapes, weights and materials (palletizing and depalletizing versions, integrated vacuum, new 230 x 140 mm size per Piab news), but no mass, payload or dimension values were retrieved; the configurator/datasheet pages were not fetched."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "_note": "INVENTED FOR THE DEMO: master data of the older cells and parts the existing programs were written for.",
+ "cells": {
+  "cell-K12": {
+   "gripper": "fxcb300",
+   "stack_height_mm": 1600,
+   "pallet_type": "EUR"
+  },
+  "cell-M07": {
+   "gripper": "vgp20",
+   "stack_height_mm": 1200,
+   "pallet_type": "EUR"
+  },
+  "cell-A03": {
+   "gripper": "fxp840",
+   "stack_height_mm": 1800,
+   "pallet_type": "IND"
+  }
+ },
+ "parts": {
+  "K-250": {
+   "L": 400,
+   "W": 300,
+   "H": 250,
+   "mass_kg": 12
+  },
+  "K-200": {
+   "L": 380,
+   "W": 280,
+   "H": 200,
+   "mass_kg": 7.5
+  },
+  "K-320": {
+   "L": 350,
+   "W": 250,
+   "H": 320,
+   "mass_kg": 10
+  },
+  "M-150": {
+   "L": 300,
+   "W": 200,
+   "H": 150,
+   "mass_kg": 4
+  },
+  "M-180": {
+   "L": 320,
+   "W": 240,
+   "H": 180,
+   "mass_kg": 6.5
+  },
+  "M-220": {
+   "L": 280,
+   "W": 200,
+   "H": 220,
+   "mass_kg": 5
+  },
+  "A-300": {
+   "L": 600,
+   "W": 400,
+   "H": 300,
+   "mass_kg": 22
+  },
+  "A-250": {
+   "L": 800,
+   "W": 400,
+   "H": 250,
+   "mass_kg": 31
+  },
+  "A-350": {
+   "L": 600,
+   "W": 500,
+   "H": 350,
+   "mass_kg": 27
+  }
+ }
+}

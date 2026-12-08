@@ -1,0 +1,53 @@
+# RCP 1 - neutral robot cell program. Units mm, deg, mm/s, s. Positions are TCP positions in the named frame.
+PROGRAM pal_M-220
+CELL cell-M07
+PART M-220
+GRIPPER vgp20
+VERSION 1
+FRAME world 0 0 0 0
+FRAME infeed 120 790 750 90
+FRAME pallet_A 1300 -600 144 90
+POINT home world 100 700 1400
+POINT clear world 500 480 1520
+POINT pick_above infeed 140.2 100.2 340
+POINT pick infeed 140.3 100.3 217.3
+PATTERN stack ON pallet_A LAYERS 4 PITCH 220 INTERLOCK mirror
+SLOT 1 180 100 0
+SLOT 2 180 300 0
+SLOT 3 180 500 0
+SLOT 4 180 700 0
+SLOT 5 460 100 0
+SLOT 6 460 300 0
+SLOT 7 460 500 0
+SLOT 8 460 700 0
+SLOT 9 740 100 0
+SLOT 10 740 300 0
+SLOT 11 740 500 0
+SLOT 12 740 700 0
+SLOT 13 1020 100 0
+SLOT 14 1020 300 0
+SLOT 15 1020 500 0
+SLOT 16 1020 700 0
+OFFSET place_above 0 0 120
+OFFSET place 0 0 -0.8
+PARAM speed_pick 250
+PARAM speed_place 150
+PARAM speed_travel 100
+PARAM vac_timeout 1
+STEPS
+10 MOVEJ home
+20 WAIT part_present=1 TIMEOUT 30 ERR E-201
+30 MOVEJ pick_above
+40 MOVEL pick SPEED speed_pick
+50 SET vacuum=1
+60 WAIT vacuum_ok=1 TIMEOUT vac_timeout ERR E-101
+70 MOVEL pick_above
+80 MOVEJ clear
+90 MOVEJ slot+place_above
+100 MOVEL slot+place SPEED speed_place
+110 SET vacuum=0
+120 WAIT vacuum_ok=0 TIMEOUT 0.5 ERR E-103
+130 MOVEL slot+place_above
+140 NEXT slot ON_FULL pallet_change
+150 GOTO 20
+END

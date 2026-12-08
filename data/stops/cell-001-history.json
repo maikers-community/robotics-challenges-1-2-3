@@ -1,0 +1,1249 @@
+{
+ "_note": "INVENTED FOR THE DEMO by data/make-demo-data.mjs: six months of operation of the demo cell.",
+ "days": 180,
+ "cycles": 1260000,
+ "cups_cycles": 172000,
+ "stops": [
+  {
+   "id": "cell-001-h0234",
+   "cell": "cell-001",
+   "days_ago": 175.332,
+   "code": "E-103",
+   "step": 120,
+   "signals": {
+    "air_bar": 5.9
+   },
+   "counters": {
+    "cycles": 32675,
+    "cups_cycles": 32675
+   },
+   "feats": {
+    "air": "ok",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "carton stuck to gripper, glue on top",
+   "by": "J. Weber",
+   "minutes": 4.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0214",
+   "cell": "cell-001",
+   "days_ago": 169.331,
+   "code": "E-401",
+   "step": 100,
+   "signals": {},
+   "counters": {
+    "cycles": 74680,
+    "cups_cycles": 74680
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_gripper_part": "yes",
+    "look_pallet": "no"
+   },
+   "note": "Karton hing noch am Greifer, entfernt",
+   "by": "S. Novak",
+   "minutes": 10.2,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0189",
+   "cell": "cell-001",
+   "days_ago": 156.022,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 34,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 167750,
+    "cups_cycles": 167750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_cups": "yes",
+    "look_carton_skew": "no"
+   },
+   "note": "quittiert, lief wieder",
+   "by": "T. Brandt",
+   "minutes": 14.6,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0190",
+   "cell": "cell-001",
+   "days_ago": 156,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 19,
+    "air_bar": 6.1
+   },
+   "counters": {
+    "cycles": 168000,
+    "cups_cycles": 168000
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_carton_skew": "no",
+    "look_carton_top": "no"
+   },
+   "note": "Sauger gewechselt",
+   "by": "J. Weber",
+   "minutes": 13.1,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0224",
+   "cell": "cell-001",
+   "days_ago": 152.631,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 191586,
+    "cups_cycles": 23586
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_upstream_run": "yes",
+    "look_upstream_jam": "yes"
+   },
+   "note": "jam on the feeding conveyor, cleared",
+   "by": "T. Brandt",
+   "minutes": 11.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0216",
+   "cell": "cell-001",
+   "days_ago": 142.846,
+   "code": "E-301",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 260077,
+    "cups_cycles": 92077
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Tür war nicht richtig zu",
+   "by": "J. Weber",
+   "minutes": 5.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0221",
+   "cell": "cell-001",
+   "days_ago": 137.146,
+   "code": "E-301",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 299975,
+    "cups_cycles": 131975
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {
+    "look_door": "yes"
+   },
+   "note": "Tür war nicht richtig zu",
+   "by": "S. Novak",
+   "minutes": 8.2,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0228",
+   "cell": "cell-001",
+   "days_ago": 130.236,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 348350,
+    "cups_cycles": 180350
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "jam on the feeding conveyor, cleared",
+   "by": "T. Brandt",
+   "minutes": 8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0191",
+   "cell": "cell-001",
+   "days_ago": 130.161,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 30,
+    "air_bar": 5.9
+   },
+   "counters": {
+    "cycles": 348750,
+    "cups_cycles": 180750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "yes",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_top": "no",
+    "look_cups": "yes"
+   },
+   "note": "no idea, restarted",
+   "by": "J. Weber",
+   "minutes": 12.3,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0192",
+   "cell": "cell-001",
+   "days_ago": 130.143,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 42,
+    "air_bar": 6.4
+   },
+   "counters": {
+    "cycles": 349000,
+    "cups_cycles": 181000
+   },
+   "feats": {
+    "vac": "almost",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_carton_skew": "no",
+    "look_carton_top": "no"
+   },
+   "note": "new suction cups fitted",
+   "by": "M. Kaya",
+   "minutes": 12.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0207",
+   "cell": "cell-001",
+   "days_ago": 130.062,
+   "code": "E-102",
+   "step": 90,
+   "signals": {
+    "vacuum_kpa": 20,
+    "air_bar": 6
+   },
+   "counters": {
+    "cycles": 349568,
+    "cups_cycles": 568
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "yes",
+    "repeat": "yes"
+   },
+   "checks": {
+    "listen_hiss": "no",
+    "look_carton_top": "no"
+   },
+   "note": "Geschwindigkeit reduziert für schwere Variante (Techniker)",
+   "by": "T. Brandt",
+   "minutes": 57.6,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0213",
+   "cell": "cell-001",
+   "days_ago": 128.634,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 2,
+    "air_bar": 6.4
+   },
+   "counters": {
+    "cycles": 359561,
+    "cups_cycles": 10561
+   },
+   "feats": {
+    "vac": "none",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "listen_hiss": "no",
+    "look_carton_top": "no"
+   },
+   "note": "Karton verdreht, neu ausgerichtet",
+   "by": "J. Weber",
+   "minutes": 5.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0203",
+   "cell": "cell-001",
+   "days_ago": 125.957,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 378304,
+    "cups_cycles": 29304
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_sensor_led": "no",
+    "look_upstream_jam": "yes"
+   },
+   "note": "Stau vor der Zelle, Kartons verklemmt, gelöst",
+   "by": "A. Rossi",
+   "minutes": 11.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0219",
+   "cell": "cell-001",
+   "days_ago": 122.77,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 400611,
+    "cups_cycles": 51611
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_upstream_jam": "no",
+    "look_sensor_led": "no"
+   },
+   "note": "Zuführband stand, Vormaschine neu gestartet",
+   "by": "M. Kaya",
+   "minutes": 5.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0231",
+   "cell": "cell-001",
+   "days_ago": 118.456,
+   "code": "E-103",
+   "step": 120,
+   "signals": {
+    "air_bar": 6.1
+   },
+   "counters": {
+    "cycles": 430807,
+    "cups_cycles": 81807
+   },
+   "feats": {
+    "air": "ok",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_gripper_part": "no"
+   },
+   "note": "blow-off valve stuck, replaced by tech",
+   "by": "J. Weber",
+   "minutes": 80.1,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0225",
+   "cell": "cell-001",
+   "days_ago": 114.03,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 461790,
+    "cups_cycles": 112790
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Stau vor der Zelle, Kartons verklemmt, gelöst",
+   "by": "S. Novak",
+   "minutes": 9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0193",
+   "cell": "cell-001",
+   "days_ago": 107.451,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 21,
+    "air_bar": 6
+   },
+   "counters": {
+    "cycles": 507750,
+    "cups_cycles": 158750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "listen_hiss": "no",
+    "look_carton_top": "no"
+   },
+   "note": "lief nach Reset wieder",
+   "by": "S. Novak",
+   "minutes": 17,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0194",
+   "cell": "cell-001",
+   "days_ago": 107.429,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 33,
+    "air_bar": 6.2
+   },
+   "counters": {
+    "cycles": 508000,
+    "cups_cycles": 159000
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_carton_skew": "no",
+    "look_cups": "yes"
+   },
+   "note": "Sauger gewechselt",
+   "by": "J. Weber",
+   "minutes": 17,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0205",
+   "cell": "cell-001",
+   "days_ago": 102.854,
+   "code": "E-102",
+   "step": 80,
+   "signals": {
+    "vacuum_kpa": 4,
+    "air_bar": 6.4
+   },
+   "counters": {
+    "cycles": 540021,
+    "cups_cycles": 32021
+   },
+   "feats": {
+    "vac": "none",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {},
+   "note": "vacuum hose fitting leaking, tech fixed",
+   "by": "S. Novak",
+   "minutes": 75.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0204",
+   "cell": "cell-001",
+   "days_ago": 100.844,
+   "code": "E-401",
+   "step": 100,
+   "signals": {},
+   "counters": {
+    "cycles": 554094,
+    "cups_cycles": 46094
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_gripper_part": "no",
+    "look_damage": "no"
+   },
+   "note": "Stapel gekippt, neu aufgesetzt",
+   "by": "T. Brandt",
+   "minutes": 14.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0218",
+   "cell": "cell-001",
+   "days_ago": 100.117,
+   "code": "E-102",
+   "step": 70,
+   "signals": {
+    "vacuum_kpa": 16,
+    "air_bar": 6.1
+   },
+   "counters": {
+    "cycles": 559183,
+    "cups_cycles": 51183
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "listen_hiss": "yes",
+    "look_carton_top": "no"
+   },
+   "note": "Schlauch am Greifer undicht, Techniker getauscht",
+   "by": "M. Kaya",
+   "minutes": 69.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0201",
+   "cell": "cell-001",
+   "days_ago": 90.057,
+   "code": "E-601",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 629603,
+    "cups_cycles": 121603
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Antriebsregler Achse 2 getauscht (Service)",
+   "by": "S. Novak",
+   "minutes": 56.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0220",
+   "cell": "cell-001",
+   "days_ago": 85.088,
+   "code": "E-102",
+   "step": 70,
+   "signals": {
+    "vacuum_kpa": 29,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 664386,
+    "cups_cycles": 156386
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "listen_hiss": "yes",
+    "look_carton_top": "no"
+   },
+   "note": "Schlauch am Greifer undicht, Techniker getauscht",
+   "by": "J. Weber",
+   "minutes": 65.4,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0211",
+   "cell": "cell-001",
+   "days_ago": 84.881,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 665833,
+    "cups_cycles": 157833
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Lichtschranke am Anschlag verschmutzt, gereinigt",
+   "by": "A. Rossi",
+   "minutes": 8.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0209",
+   "cell": "cell-001",
+   "days_ago": 81.946,
+   "code": "E-401",
+   "step": 100,
+   "signals": {},
+   "counters": {
+    "cycles": 686377,
+    "cups_cycles": 178377
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "pallet not against the stops, pushed back",
+   "by": "S. Novak",
+   "minutes": 9.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0195",
+   "cell": "cell-001",
+   "days_ago": 80.014,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 26,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 699750,
+    "cups_cycles": 191750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_top": "no",
+    "look_cups": "yes"
+   },
+   "note": "quittiert, lief wieder",
+   "by": "A. Rossi",
+   "minutes": 12.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0196",
+   "cell": "cell-001",
+   "days_ago": 80,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 44,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 700000,
+    "cups_cycles": 192000
+   },
+   "feats": {
+    "vac": "almost",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {},
+   "note": "Schaum verschlissen, neu",
+   "by": "M. Kaya",
+   "minutes": 15.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0210",
+   "cell": "cell-001",
+   "days_ago": 75.864,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 18,
+    "air_bar": 6.1
+   },
+   "counters": {
+    "cycles": 728951,
+    "cups_cycles": 28951
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_top": "yes",
+    "look_cups": "no"
+   },
+   "note": "Karton lag schief am Anschlag, gerade gerückt",
+   "by": "A. Rossi",
+   "minutes": 10.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0206",
+   "cell": "cell-001",
+   "days_ago": 66.093,
+   "code": "E-103",
+   "step": 120,
+   "signals": {
+    "air_bar": 5.9
+   },
+   "counters": {
+    "cycles": 797348,
+    "cups_cycles": 97348
+   },
+   "feats": {
+    "air": "ok",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Abblasventil schaltet nicht, Techniker getauscht",
+   "by": "T. Brandt",
+   "minutes": 75.4,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0223",
+   "cell": "cell-001",
+   "days_ago": 63.265,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 817146,
+    "cups_cycles": 117146
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_upstream_jam": "yes",
+    "look_sensor_led": "no"
+   },
+   "note": "Stau vor der Zelle, Kartons verklemmt, gelöst",
+   "by": "S. Novak",
+   "minutes": 11.1,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0202",
+   "cell": "cell-001",
+   "days_ago": 62.463,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 17,
+    "air_bar": 4.2
+   },
+   "counters": {
+    "cycles": 822761,
+    "cups_cycles": 122761
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "low",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "box twisted at stop, realigned",
+   "by": "M. Kaya",
+   "minutes": 10.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0233",
+   "cell": "cell-001",
+   "days_ago": 57.511,
+   "code": "E-601",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 857424,
+    "cups_cycles": 157424
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Antriebsregler Achse 2 getauscht (Service)",
+   "by": "A. Rossi",
+   "minutes": 82.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0197",
+   "cell": "cell-001",
+   "days_ago": 55.016,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 17,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 874750,
+    "cups_cycles": 174750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_skew": "no",
+    "listen_hiss": "no"
+   },
+   "note": "lief nach Reset wieder",
+   "by": "S. Novak",
+   "minutes": 15.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0198",
+   "cell": "cell-001",
+   "days_ago": 55,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 27,
+    "air_bar": 6.2
+   },
+   "counters": {
+    "cycles": 875000,
+    "cups_cycles": 175000
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_cups": "yes",
+    "look_carton_top": "no"
+   },
+   "note": "Schaum verschlissen, neu",
+   "by": "J. Weber",
+   "minutes": 12.3,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0212",
+   "cell": "cell-001",
+   "days_ago": 48.58,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 25,
+    "air_bar": 3.9
+   },
+   "counters": {
+    "cycles": 919938,
+    "cups_cycles": 44938
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "low",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_cups": "yes",
+    "listen_hiss": "no"
+   },
+   "note": "Druckluft nur 4,2 bar, Absperrhahn war halb zu",
+   "by": "S. Novak",
+   "minutes": 4.8,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0215",
+   "cell": "cell-001",
+   "days_ago": 37.182,
+   "code": "E-301",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 999729,
+    "cups_cycles": 124729
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {
+    "look_door": "no"
+   },
+   "note": "door not fully closed, shut it properly",
+   "by": "M. Kaya",
+   "minutes": 6.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0217",
+   "cell": "cell-001",
+   "days_ago": 36.307,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 4,
+    "air_bar": 6.3
+   },
+   "counters": {
+    "cycles": 1005850,
+    "cups_cycles": 130850
+   },
+   "feats": {
+    "vac": "none",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "Deckel nass und eingedrückt, raus",
+   "by": "A. Rossi",
+   "minutes": 9.4,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0230",
+   "cell": "cell-001",
+   "days_ago": 36.177,
+   "code": "E-302",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 1006758,
+    "cups_cycles": 131758
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {
+    "panel_pallet_ack": "yes",
+    "look_curtain_object": "no"
+   },
+   "note": "Palettenwechsel nicht quittiert",
+   "by": "S. Novak",
+   "minutes": 5.1,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0232",
+   "cell": "cell-001",
+   "days_ago": 33.801,
+   "code": "E-401",
+   "step": 100,
+   "signals": {},
+   "counters": {
+    "cycles": 1023395,
+    "cups_cycles": 148395
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_damage": "no",
+    "look_pallet": "yes"
+   },
+   "note": "Palette verrutscht, an Anschlag geschoben",
+   "by": "M. Kaya",
+   "minutes": 6.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0226",
+   "cell": "cell-001",
+   "days_ago": 26.164,
+   "code": "E-301",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 1076852,
+    "cups_cycles": 201852
+   },
+   "feats": {
+    "repeat": "yes"
+   },
+   "checks": {},
+   "note": "Tür war nicht richtig zu",
+   "by": "J. Weber",
+   "minutes": 6.5,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0199",
+   "cell": "cell-001",
+   "days_ago": 24.59,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 29,
+    "air_bar": 5.9
+   },
+   "counters": {
+    "cycles": 1087750,
+    "cups_cycles": 212750
+   },
+   "feats": {
+    "vac": "weak",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_skew": "no",
+    "look_carton_top": "no"
+   },
+   "note": "lief nach Reset wieder",
+   "by": "M. Kaya",
+   "minutes": 17.1,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0200",
+   "cell": "cell-001",
+   "days_ago": 24.571,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 43,
+    "air_bar": 6.1
+   },
+   "counters": {
+    "cycles": 1088000,
+    "cups_cycles": 213000
+   },
+   "feats": {
+    "vac": "almost",
+    "air": "ok",
+    "cups": "old",
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_cups": "yes",
+    "look_carton_skew": "no"
+   },
+   "note": "Schaum verschlissen, neu",
+   "by": "J. Weber",
+   "minutes": 18.7,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0222",
+   "cell": "cell-001",
+   "days_ago": 18.377,
+   "code": "E-201",
+   "step": 20,
+   "signals": {},
+   "counters": {
+    "cycles": 1131364,
+    "cups_cycles": 43364
+   },
+   "feats": {
+    "prog_change": "no",
+    "repeat": "yes"
+   },
+   "checks": {
+    "look_upstream_run": "no",
+    "look_upstream_jam": "yes"
+   },
+   "note": "jam on the feeding conveyor, cleared",
+   "by": "T. Brandt",
+   "minutes": 5.9,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0227",
+   "cell": "cell-001",
+   "days_ago": 18.194,
+   "code": "E-101",
+   "step": 60,
+   "signals": {
+    "vacuum_kpa": 44,
+    "air_bar": 5.9
+   },
+   "counters": {
+    "cycles": 1132641,
+    "cups_cycles": 44641
+   },
+   "feats": {
+    "vac": "almost",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {},
+   "note": "vacuum switch filter blocked, tech cleaned it",
+   "by": "A. Rossi",
+   "minutes": 82.4,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0208",
+   "cell": "cell-001",
+   "days_ago": 17.995,
+   "code": "E-102",
+   "step": 80,
+   "signals": {
+    "vacuum_kpa": 43,
+    "air_bar": 6.2
+   },
+   "counters": {
+    "cycles": 1134036,
+    "cups_cycles": 46036
+   },
+   "feats": {
+    "vac": "almost",
+    "air": "ok",
+    "cups": "fresh",
+    "prog_change": "no",
+    "repeat": "no"
+   },
+   "checks": {
+    "look_carton_top": "yes",
+    "look_cups": "no"
+   },
+   "note": "Karton oben aufgerissen, aussortiert",
+   "by": "S. Novak",
+   "minutes": 7.4,
+   "program_version": 1,
+   "status": "resolved"
+  },
+  {
+   "id": "cell-001-h0229",
+   "cell": "cell-001",
+   "days_ago": 13.112,
+   "code": "E-302",
+   "step": null,
+   "signals": {},
+   "counters": {
+    "cycles": 1168217,
+    "cups_cycles": 80217
+   },
+   "feats": {
+    "repeat": "no"
+   },
+   "checks": {
+    "look_curtain_object": "yes",
+    "panel_pallet_ack": "no"
+   },
+   "note": "stretch film in the light curtain, taken out",
+   "by": "T. Brandt",
+   "minutes": 3.7,
+   "program_version": 1,
+   "status": "resolved"
+  }
+ ]
+}

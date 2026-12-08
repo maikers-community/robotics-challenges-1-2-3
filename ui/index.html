@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimus</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<header>
+  <div class="brand"><b>Optimus</b><span id="cellname">No cell yet</span></div>
+  <nav id="stages"></nav>
+  <div class="hdr-right"><button id="demo" title="Plays the factory and the three challenges on its own, at double speed">Demo</button><span id="modelchip" title="An open language model running on this machine may read enquiry text and fix notes the fixed rules cannot read. It decides nothing: every value is checked in code against the text.">Local model on</span><span title="Robot and gripper figures come from public datasheets. Prices, house rules, existing programs and stop history are invented for this demo. Each invented figure is labelled where it is shown.">Demo data</span><button id="reset">Start over</button></div>
+</header>
+<div id="life"></div>
+<main>
+  <section id="left">
+    <div id="viewhead"><h1 id="viewtitle"></h1><div id="viewtabs"><button data-v="3d" class="on">3D</button><button data-v="2d">Drawing</button></div></div>
+    <div id="scene"></div>
+    <div id="trimscene" class="scene3" hidden></div>
+    <svg id="drawing" hidden viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid meet"></svg>
+    <p class="note" id="viewnote"></p>
+    <div id="gsum"></div>
+    <div id="gauges"></div>
+    <div id="calc"></div>
+  </section>
+  <section id="panel"></section>
+</main>
+<div id="demobar" hidden></div>
+<div id="democur" hidden><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 3l14 8-6.2 1.6L9.6 19z" fill="#111" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+<div id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

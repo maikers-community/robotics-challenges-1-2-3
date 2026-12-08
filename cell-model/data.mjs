@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const DATA = path.join(ROOT, 'data');
+export const readJSON = p => JSON.parse(fs.readFileSync(path.isAbsolute(p) ? p : path.join(DATA, p), 'utf8'));
+export const writeJSON = (p, v) => { const f = path.isAbsolute(p) ? p : path.join(DATA, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 1)); };
+export const readText = p => fs.readFileSync(path.isAbsolute(p) ? p : path.join(DATA, p), 'utf8');
+export const robots = () => readJSON('robots.json').robots;
+export const grippers = () => readJSON('grippers.json').grippers;
+export const rules = () => readJSON('rules.json');

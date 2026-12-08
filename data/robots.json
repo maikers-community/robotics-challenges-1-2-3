@@ -1,0 +1,239 @@
+{
+ "_note": "payload_kg, reach_mm, mass_kg, axes: public datasheet values (see datasheet-verification.json for sources). shoulder_h_mm, r_min_mm, v_mps, a_mps2 and price_eur are ESTIMATES INVENTED FOR THE DEMO; v/a are effective path values, calibrated for the IRB 460 to its published benchmark (2190 cycles/h, 60 kg, 400/2000/400 mm).",
+ "robots": [
+  {
+   "id": "ur10e",
+   "maker": "Universal Robots",
+   "model": "UR10e",
+   "kind": "cobot",
+   "payload_kg": 12.5,
+   "reach_mm": 1300,
+   "mass_kg": 33.5,
+   "axes": 6,
+   "shoulder_h_mm": 181,
+   "r_min_mm": 300,
+   "v_mps": 1.0,
+   "a_mps2": 2.5,
+   "price_eur": [
+    38000,
+    46000
+   ]
+  },
+  {
+   "id": "ur20",
+   "maker": "Universal Robots",
+   "model": "UR20",
+   "kind": "cobot",
+   "payload_kg": 20,
+   "reach_mm": 1750,
+   "mass_kg": 64,
+   "axes": 6,
+   "shoulder_h_mm": 236,
+   "r_min_mm": 350,
+   "v_mps": 1.0,
+   "a_mps2": 2.5,
+   "price_eur": [
+    52000,
+    62000
+   ]
+  },
+  {
+   "id": "ur30",
+   "maker": "Universal Robots",
+   "model": "UR30",
+   "kind": "cobot",
+   "payload_kg": 30,
+   "reach_mm": 1300,
+   "mass_kg": 63.5,
+   "axes": 6,
+   "shoulder_h_mm": 236,
+   "r_min_mm": 300,
+   "v_mps": 0.9,
+   "a_mps2": 2.2,
+   "price_eur": [
+    56000,
+    66000
+   ]
+  },
+  {
+   "id": "crx25ia",
+   "maker": "FANUC",
+   "model": "CRX-25iA",
+   "kind": "cobot",
+   "payload_kg": 25,
+   "reach_mm": 1889,
+   "mass_kg": 135,
+   "axes": 6,
+   "shoulder_h_mm": 370,
+   "r_min_mm": 380,
+   "v_mps": 1.0,
+   "a_mps2": 2.5,
+   "price_eur": [
+    58000,
+    70000
+   ]
+  },
+  {
+   "id": "h2515",
+   "maker": "Doosan",
+   "model": "H2515",
+   "kind": "cobot",
+   "payload_kg": 25,
+   "reach_mm": 1500,
+   "mass_kg": 77,
+   "axes": 6,
+   "shoulder_h_mm": 200,
+   "r_min_mm": 320,
+   "v_mps": 1.0,
+   "a_mps2": 2.5,
+   "price_eur": [
+    50000,
+    60000
+   ]
+  },
+  {
+   "id": "kr40pa",
+   "maker": "KUKA",
+   "model": "KR 40 PA",
+   "kind": "palletiser",
+   "payload_kg": 40,
+   "reach_mm": 2091,
+   "mass_kg": 700,
+   "axes": 4,
+   "shoulder_h_mm": 650,
+   "r_min_mm": 550,
+   "v_mps": 5.0,
+   "a_mps2": 20,
+   "price_eur": [
+    48000,
+    60000
+   ]
+  },
+  {
+   "id": "mpl80",
+   "maker": "Yaskawa",
+   "model": "MPL80II",
+   "kind": "palletiser",
+   "payload_kg": 80,
+   "reach_mm": 2061,
+   "mass_kg": 550,
+   "axes": 5,
+   "shoulder_h_mm": 540,
+   "r_min_mm": 550,
+   "v_mps": 4.5,
+   "a_mps2": 18,
+   "price_eur": [
+    55000,
+    68000
+   ]
+  },
+  {
+   "id": "irb460",
+   "maker": "ABB",
+   "model": "IRB 460",
+   "kind": "palletiser",
+   "payload_kg": 110,
+   "reach_mm": 2400,
+   "mass_kg": 925,
+   "axes": 4,
+   "shoulder_h_mm": 740,
+   "r_min_mm": 650,
+   "v_mps": 5.5,
+   "a_mps2": 25,
+   "price_eur": [
+    62000,
+    76000
+   ]
+  },
+  {
+   "id": "m410ic110",
+   "maker": "FANUC",
+   "model": "M-410iC/110",
+   "kind": "palletiser",
+   "payload_kg": 110,
+   "reach_mm": 2403,
+   "mass_kg": 1030,
+   "axes": 4,
+   "shoulder_h_mm": 720,
+   "r_min_mm": 650,
+   "v_mps": 5.2,
+   "a_mps2": 22,
+   "price_eur": [
+    64000,
+    78000
+   ]
+  },
+  {
+   "id": "kr120pa",
+   "maker": "KUKA",
+   "model": "KR 120 R3200 PA",
+   "kind": "palletiser",
+   "payload_kg": 120,
+   "reach_mm": 3195,
+   "mass_kg": 1075,
+   "axes": 5,
+   "shoulder_h_mm": 850,
+   "r_min_mm": 850,
+   "v_mps": 4.5,
+   "a_mps2": 14,
+   "price_eur": [
+    78000,
+    95000
+   ]
+  },
+  {
+   "id": "mpl160",
+   "maker": "Yaskawa",
+   "model": "MPL160II",
+   "kind": "palletiser",
+   "payload_kg": 160,
+   "reach_mm": 3159,
+   "mass_kg": 1700,
+   "axes": 4,
+   "shoulder_h_mm": 880,
+   "r_min_mm": 850,
+   "v_mps": 4.3,
+   "a_mps2": 13,
+   "price_eur": [
+    82000,
+    99000
+   ]
+  },
+  {
+   "id": "irb660",
+   "maker": "ABB",
+   "model": "IRB 660-180/3.15",
+   "kind": "palletiser",
+   "payload_kg": 180,
+   "reach_mm": 3150,
+   "mass_kg": 1750,
+   "axes": 4,
+   "shoulder_h_mm": 900,
+   "r_min_mm": 850,
+   "v_mps": 4.3,
+   "a_mps2": 13,
+   "price_eur": [
+    85000,
+    104000
+   ]
+  },
+  {
+   "id": "m410ic185",
+   "maker": "FANUC",
+   "model": "M-410iC/185",
+   "kind": "palletiser",
+   "payload_kg": 185,
+   "reach_mm": 3143,
+   "mass_kg": 1600,
+   "axes": 4,
+   "shoulder_h_mm": 900,
+   "r_min_mm": 850,
+   "v_mps": 4.3,
+   "a_mps2": 13,
+   "price_eur": [
+    88000,
+    106000
+   ]
+  }
+ ]
+}

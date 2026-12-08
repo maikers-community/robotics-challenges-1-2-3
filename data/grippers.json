@@ -1,0 +1,199 @@
+{
+ "_note": "Representative gripper classes modelled on public product families. mass and max payload follow public data where checked (see datasheet-verification.json); footprint, suction fill factor, vacuum level, grip times, compression and prices are ESTIMATES INVENTED FOR THE DEMO. VGP20: 20 kg only at low acceleration, 10 kg typical for cardboard (datasheet) - the cardboard value is used for cartons. FMP 640 height includes an estimated 50 mm flange adapter. fmp380, fxp840, clamp600 and bag50 are GENERIC classes with invented values.",
+ "grippers": [
+  {
+   "id": "vgp20",
+   "model": "OnRobot VGP20 (electric vacuum)",
+   "type": "vacuum",
+   "for": [
+    "cobot"
+   ],
+   "mass_kg": 2.55,
+   "max_payload_kg": 20,
+   "height_mm": 92,
+   "footprint_mm": [
+    264,
+    184
+   ],
+   "fill": 0.3,
+   "vacuum_kpa": 45,
+   "compress_mm": 3,
+   "t_grip_s": 0.35,
+   "t_release_s": 0.25,
+   "suits": [
+    "carton_closed"
+   ],
+   "price_eur": [
+    4500,
+    6000
+   ],
+   "cardboard_payload_kg": 10
+  },
+  {
+   "id": "fxcb300",
+   "model": "Schmalz FXCB area gripper 297x123 (cobot set)",
+   "type": "vacuum",
+   "for": [
+    "cobot",
+    "palletiser"
+   ],
+   "mass_kg": 2.2,
+   "max_payload_kg": 18,
+   "height_mm": 158,
+   "footprint_mm": [
+    297,
+    123
+   ],
+   "fill": 0.35,
+   "vacuum_kpa": 35,
+   "compress_mm": 5,
+   "t_grip_s": 0.3,
+   "t_release_s": 0.25,
+   "suits": [
+    "carton_closed"
+   ],
+   "price_eur": [
+    3500,
+    5000
+   ]
+  },
+  {
+   "id": "fmp380",
+   "model": "Schmalz FMP area gripper 380x130",
+   "type": "vacuum",
+   "for": [
+    "cobot",
+    "palletiser"
+   ],
+   "mass_kg": 4.5,
+   "max_payload_kg": 40,
+   "height_mm": 170,
+   "footprint_mm": [
+    380,
+    130
+   ],
+   "fill": 0.35,
+   "vacuum_kpa": 35,
+   "compress_mm": 5,
+   "t_grip_s": 0.25,
+   "t_release_s": 0.2,
+   "suits": [
+    "carton_closed"
+   ],
+   "price_eur": [
+    4000,
+    5500
+   ]
+  },
+  {
+   "id": "fmp640",
+   "model": "Schmalz FMP-S strip gripper 640x130",
+   "type": "vacuum",
+   "for": [
+    "palletiser"
+   ],
+   "mass_kg": 3.5,
+   "max_payload_kg": 60,
+   "height_mm": 120,
+   "footprint_mm": [
+    640,
+    130
+   ],
+   "fill": 0.35,
+   "vacuum_kpa": 35,
+   "compress_mm": 5,
+   "t_grip_s": 0.25,
+   "t_release_s": 0.2,
+   "suits": [
+    "carton_closed"
+   ],
+   "price_eur": [
+    5000,
+    7000
+   ]
+  },
+  {
+   "id": "fxp840",
+   "model": "Schmalz FXP area gripper 840x250 (integrated ejector)",
+   "type": "vacuum",
+   "for": [
+    "palletiser"
+   ],
+   "mass_kg": 14,
+   "max_payload_kg": 120,
+   "height_mm": 200,
+   "footprint_mm": [
+    840,
+    250
+   ],
+   "fill": 0.35,
+   "vacuum_kpa": 35,
+   "compress_mm": 8,
+   "t_grip_s": 0.25,
+   "t_release_s": 0.2,
+   "suits": [
+    "carton_closed"
+   ],
+   "price_eur": [
+    8000,
+    11000
+   ]
+  },
+  {
+   "id": "clamp600",
+   "model": "Side clamp gripper 600 (generic)",
+   "type": "clamp",
+   "for": [
+    "palletiser"
+   ],
+   "mass_kg": 28,
+   "max_payload_kg": 60,
+   "height_mm": 350,
+   "footprint_mm": [
+    650,
+    450
+   ],
+   "fill": 0,
+   "vacuum_kpa": 0,
+   "compress_mm": 0,
+   "t_grip_s": 0.5,
+   "t_release_s": 0.4,
+   "suits": [
+    "carton_closed",
+    "carton_open",
+    "crate"
+   ],
+   "price_eur": [
+    9000,
+    13000
+   ]
+  },
+  {
+   "id": "bag50",
+   "model": "Bag finger gripper 50 kg (generic)",
+   "type": "bag",
+   "for": [
+    "palletiser"
+   ],
+   "mass_kg": 45,
+   "max_payload_kg": 50,
+   "height_mm": 450,
+   "footprint_mm": [
+    700,
+    450
+   ],
+   "fill": 0,
+   "vacuum_kpa": 0,
+   "compress_mm": 0,
+   "t_grip_s": 0.6,
+   "t_release_s": 0.5,
+   "suits": [
+    "bag"
+   ],
+   "price_eur": [
+    11000,
+    16000
+   ]
+  }
+ ]
+}

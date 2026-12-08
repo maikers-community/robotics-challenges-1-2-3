@@ -1,0 +1,33 @@
+{
+  "_note": "The rule set the company owns. All thresholds are ESTIMATES INVENTED FOR THE DEMO unless a source is named; each is shown next to the calculation that uses it.",
+  "payload_margin": 0.10,
+  "reach_margin": 0.05,
+  "cycle_margin": 0.10,
+  "grip_safety_factor": 2.0,
+  "grip_safety_factor_note": "vacuum holding force >= S x m x (g + a); S = 2 for top grip on porous cardboard (rule of thumb used by vacuum suppliers)",
+  "vertical_accel_mps2": 5,
+  "approach_clearance_mm": 120,
+  "travel_clearance_mm": 100,
+  "settle_s": 0.2,
+  "load_accel_derate": 0.5,
+  "pallets": {
+    "EUR": {"name":"EUR pallet 1200x800","L":1200,"W":800,"H":144,"max_load_kg":1500},
+    "IND": {"name":"Industrial pallet 1200x1000","L":1200,"W":1000,"H":150,"max_load_kg":1500},
+    "HALF": {"name":"Half pallet 800x600","L":800,"W":600,"H":144,"max_load_kg":500}
+  },
+  "two_stations_if_pallet_interval_below_min": 15,
+  "fence_margin_mm": 600,
+  "fence_height_mm": 2200,
+  "pedestal_options_mm": [0, 200, 400, 600, 800, 1000],
+  "prices_eur": {
+    "pedestal_per_100mm": [350, 500],
+    "infeed_stop_section": [6000, 9000],
+    "pallet_station": [2500, 4000],
+    "safety_fenced_base": [9000, 13000],
+    "light_curtain_muting_per_station": [3500, 5000],
+    "safety_cobot_scanner": [6000, 9000],
+    "controls_software": [12000, 18000],
+    "engineering_commissioning_frac": [0.22, 0.30]
+  },
+  "payback": {"work_days_per_year": 230, "hours_per_shift": 7.5, "running_cost_frac": 0.03}
+}

@@ -1,0 +1,1 @@
+Hello, we want to automate palletising of cartons at the end of our packaging line. Cartons weigh up to 14 kg, eight arrive per minute, pallets are stacked to 1.6 metres. Can a robot do this, which one, with which gripper, at what cost, and does it pay back?

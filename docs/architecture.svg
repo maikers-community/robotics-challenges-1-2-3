@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" width="1200" height="748" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Architecture of Optimus: three challenge pipelines on one cell record">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="1200" height="748" fill="#ffffff"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#0f172a">Optimus: three challenges, one cell record</text>
+<text x="40" y="70" font-size="14" fill="#475569">Every number is computed and tested. A language model may read text; it never decides. A named person releases.</text>
+<rect x="40" y="92" width="360" height="436" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-opacity=".35"/>
+<circle cx="70" cy="120" r="14" fill="#c2410c"/><text x="70" y="125" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="94" y="118" font-size="17" font-weight="700" fill="#0f172a">Variant to program</text>
+<text x="94" y="136" font-size="12" fill="#475569" font-family="ui-monospace, Menlo, Consolas, monospace">variants/  trim/</text>
+<rect x="60" y="150" width="320" height="54" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="220" y="173" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">New part variant</text>
+<text x="220" y="191" font-size="12" fill="#475569" text-anchor="middle">plus the released program</text>
+<line x1="220" y1="204" x2="220" y2="224" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="60" y="226" width="320" height="54" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="1.5" />
+<text x="220" y="249" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Learn the rules</text>
+<text x="220" y="267" font-size="12" fill="#475569" text-anchor="middle">from nine existing programs</text>
+<line x1="220" y1="280" x2="220" y2="300" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="60" y="302" width="320" height="54" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="1.5" />
+<text x="220" y="325" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Write the changed program</text>
+<text x="220" y="343" font-size="12" fill="#475569" text-anchor="middle">a reason for every change</text>
+<line x1="220" y1="356" x2="220" y2="376" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="60" y="378" width="320" height="54" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="1.5" />
+<text x="220" y="401" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Check every position</text>
+<text x="220" y="419" font-size="12" fill="#475569" text-anchor="middle">reach, working area, tool, fixture</text>
+<line x1="220" y1="432" x2="220" y2="452" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="60" y="454" width="320" height="54" rx="27" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" />
+<text x="220" y="477" font-size="14.5" font-weight="600" fill="#fff" text-anchor="middle">Technician releases</text>
+<text x="220" y="495" font-size="12" fill="#fff" text-anchor="middle">named; blocked programs cannot be released</text>
+<rect x="420" y="92" width="360" height="436" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity=".35"/>
+<circle cx="450" cy="120" r="14" fill="#1d4ed8"/><text x="450" y="125" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="474" y="118" font-size="17" font-weight="700" fill="#0f172a">Enquiry to concept</text>
+<text x="474" y="136" font-size="12" fill="#475569" font-family="ui-monospace, Menlo, Consolas, monospace">concept/  cell-model/</text>
+<rect x="440" y="150" width="320" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="600" y="173" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Customer enquiry</text>
+<text x="600" y="191" font-size="12" fill="#475569" text-anchor="middle">free text, English or German</text>
+<line x1="600" y1="204" x2="600" y2="224" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="440" y="226" width="320" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="600" y="249" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Read, and ask back</text>
+<text x="600" y="267" font-size="12" fill="#475569" text-anchor="middle">questions for what is missing</text>
+<line x1="600" y1="280" x2="600" y2="300" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="440" y="302" width="320" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="600" y="325" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Solve the cell</text>
+<text x="600" y="343" font-size="12" fill="#475569" text-anchor="middle">every robot x gripper x layout</text>
+<line x1="600" y1="356" x2="600" y2="376" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="440" y="378" width="320" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="600" y="401" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Eleven computed checks</text>
+<text x="600" y="419" font-size="12" fill="#475569" text-anchor="middle">payload, reach, cycle time, datasheets</text>
+<line x1="600" y1="432" x2="600" y2="452" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="440" y="454" width="320" height="54" rx="27" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="600" y="477" font-size="14.5" font-weight="600" fill="#fff" text-anchor="middle">Engineer releases</text>
+<text x="600" y="495" font-size="12" fill="#fff" text-anchor="middle">named; no name, no release</text>
+<rect x="800" y="92" width="360" height="436" rx="12" fill="#ecfdf5" stroke="#047857" stroke-opacity=".35"/>
+<circle cx="830" cy="120" r="14" fill="#047857"/><text x="830" y="125" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="854" y="118" font-size="17" font-weight="700" fill="#0f172a">Stop to restart</text>
+<text x="854" y="136" font-size="12" fill="#475569" font-family="ui-monospace, Menlo, Consolas, monospace">stops/  night/</text>
+<rect x="820" y="150" width="320" height="54" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="980" y="173" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Stop</text>
+<text x="980" y="191" font-size="12" fill="#475569" text-anchor="middle">error code, program step, signals</text>
+<line x1="980" y1="204" x2="980" y2="224" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="820" y="226" width="320" height="54" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.5" />
+<text x="980" y="249" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Rank the causes</text>
+<text x="980" y="267" font-size="12" fill="#475569" text-anchor="middle">from the stop history of this cell</text>
+<line x1="980" y1="280" x2="980" y2="300" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="820" y="302" width="320" height="54" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.5" />
+<text x="980" y="325" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Order the checks</text>
+<text x="980" y="343" font-size="12" fill="#475569" text-anchor="middle">quick and safe first, most decisive marked</text>
+<line x1="980" y1="356" x2="980" y2="376" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="820" y="378" width="320" height="54" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.5" />
+<text x="980" y="401" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">Safety guard in code</text>
+<text x="980" y="419" font-size="12" fill="#475569" text-anchor="middle">no step into a running cell</text>
+<line x1="980" y1="432" x2="980" y2="452" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="820" y="454" width="320" height="54" rx="27" fill="#047857" stroke="#047857" stroke-width="1.5" />
+<text x="980" y="477" font-size="14.5" font-weight="600" fill="#fff" text-anchor="middle">Operator acts or hands over</text>
+<text x="980" y="495" font-size="12" fill="#fff" text-anchor="middle">the fix note is read and learned</text>
+<line x1="220" y1="528" x2="220" y2="560" stroke="#475569" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="600" y1="528" x2="600" y2="560" stroke="#475569" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="980" y1="528" x2="980" y2="560" stroke="#475569" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="40" y="562" width="1120" height="62" rx="10" fill="#0f172a"/>
+<text x="600" y="588" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Cell record: one per robot cell</text>
+<text x="600" y="608" font-size="12.5" fill="#cbd5e1" text-anchor="middle">geometry and reach, robot and gripper, released program versions, stop history, the source of every number</text>
+<rect x="40" y="644" width="360" height="74" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="58" y="668" font-size="14" font-weight="700" fill="#0f172a">Optional reader</text>
+<text x="58" y="688" font-size="12" fill="#475569">Claude API or a local model reads wording</text>
+<text x="58" y="704" font-size="12" fill="#475569">the patterns miss; each value is verified in code</text>
+<rect x="420" y="644" width="360" height="74" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="438" y="668" font-size="14" font-weight="700" fill="#0f172a">3D simulation</text>
+<text x="438" y="688" font-size="12" fill="#475569">cell and tool paths are drawn from the record,</text>
+<text x="438" y="704" font-size="12" fill="#475569">the factory from a tested timeline; it decides nothing</text>
+<rect x="800" y="644" width="360" height="74" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="818" y="668" font-size="14" font-weight="700" fill="#0f172a">Proof</text>
+<text x="818" y="688" font-size="12" fill="#475569">97 tests, offline, no dependencies;</text>
+<text x="818" y="704" font-size="12" fill="#475569">night replay measures downtime and error rate</text>
+</svg>

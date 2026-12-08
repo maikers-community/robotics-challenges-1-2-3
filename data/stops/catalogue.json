@@ -1,0 +1,496 @@
+{
+ "_note": "INVENTED FOR THE DEMO: error codes, causes, checks and permitted actions of the demo cell. In a real cell this comes from the integrator's documentation and the operating company's permission rules. p_yes = expert starting value for 'how often is this observation positive when this is the cause'; it is updated from recorded check results.",
+ "codes": {
+  "E-101": {
+   "text": "Vacuum not reached",
+   "steps": [
+    60
+   ],
+   "causes": [
+    "cup_worn",
+    "part_skewed",
+    "air_low",
+    "vacuum_switch",
+    "carton_damaged",
+    "pick_height_off"
+   ]
+  },
+  "E-102": {
+   "text": "Vacuum lost during motion",
+   "steps": [
+    70,
+    80,
+    90,
+    100
+   ],
+   "causes": [
+    "cup_worn",
+    "carton_damaged",
+    "hose_leak",
+    "accel_too_high"
+   ]
+  },
+  "E-103": {
+   "text": "Part not released",
+   "steps": [
+    120
+   ],
+   "causes": [
+    "part_sticks",
+    "blowoff_valve"
+   ]
+  },
+  "E-201": {
+   "text": "No part at infeed (timeout)",
+   "steps": [
+    20
+   ],
+   "causes": [
+    "upstream_jam",
+    "infeed_stopped",
+    "part_sensor"
+   ]
+  },
+  "E-301": {
+   "text": "Access door not closed / not locked",
+   "steps": [],
+   "causes": [
+    "door_not_latched",
+    "door_switch_fault"
+   ]
+  },
+  "E-302": {
+   "text": "Light curtain interrupted at pallet station",
+   "steps": [],
+   "causes": [
+    "pallet_change_not_ack",
+    "object_in_curtain",
+    "curtain_misaligned"
+   ]
+  },
+  "E-401": {
+   "text": "Collision detected",
+   "steps": [
+    40,
+    100
+   ],
+   "causes": [
+    "part_stuck_on_gripper",
+    "pallet_shifted",
+    "stack_collapsed",
+    "mechanical_damage"
+   ]
+  },
+  "E-601": {
+   "text": "Drive fault axis 2",
+   "steps": [],
+   "technician_only": true,
+   "causes": [
+    "drive_fault"
+   ]
+  },
+  "E-303": {
+   "text": "Emergency stop circuit: channel discrepancy",
+   "steps": [],
+   "technician_only": true,
+   "causes": [
+    "estop_channel_fault"
+   ]
+  }
+ },
+ "causes": {
+  "cup_worn": {
+   "label": "Sealing foam / suction cups worn",
+   "action": "act_replace_cups",
+   "component": "gripper"
+  },
+  "part_skewed": {
+   "label": "Carton lying crooked at the infeed stop",
+   "action": "act_realign_carton",
+   "component": "infeed"
+  },
+  "air_low": {
+   "label": "Compressed air supply too low",
+   "action": "act_air_supply",
+   "component": "supply"
+  },
+  "vacuum_switch": {
+   "label": "Vacuum switch or filter dirty",
+   "action": "tech",
+   "component": "gripper"
+  },
+  "carton_damaged": {
+   "label": "Carton top damaged, open or wet",
+   "action": "act_remove_carton",
+   "component": "part"
+  },
+  "pick_height_off": {
+   "label": "Pick position does not fit the part (after a program change)",
+   "action": "tech",
+   "component": "program"
+  },
+  "hose_leak": {
+   "label": "Vacuum hose or fitting leaking",
+   "action": "tech",
+   "component": "gripper"
+  },
+  "accel_too_high": {
+   "label": "Motion too fast for this part weight",
+   "action": "tech",
+   "component": "program"
+  },
+  "part_sticks": {
+   "label": "Carton sticks to the gripper (tape, glue, label)",
+   "action": "act_remove_carton",
+   "component": "part"
+  },
+  "blowoff_valve": {
+   "label": "Blow-off valve not switching",
+   "action": "tech",
+   "component": "gripper"
+  },
+  "upstream_jam": {
+   "label": "Cartons jammed upstream of the cell",
+   "action": "act_clear_upstream",
+   "component": "upstream"
+  },
+  "infeed_stopped": {
+   "label": "Feeding conveyor or upstream machine stopped",
+   "action": "act_restart_upstream",
+   "component": "upstream"
+  },
+  "part_sensor": {
+   "label": "Part sensor at the stop dirty or misaligned",
+   "action": "act_clean_sensor",
+   "component": "infeed"
+  },
+  "door_not_latched": {
+   "label": "Door not fully closed or latch not engaged",
+   "action": "act_close_door",
+   "component": "safety"
+  },
+  "door_switch_fault": {
+   "label": "Door switch defective or misaligned",
+   "action": "tech",
+   "component": "safety"
+  },
+  "pallet_change_not_ack": {
+   "label": "Pallet change not acknowledged",
+   "action": "act_ack_pallet",
+   "component": "pallet station"
+  },
+  "object_in_curtain": {
+   "label": "Something hanging in the light curtain field (film, strap)",
+   "action": "act_clear_curtain",
+   "component": "pallet station"
+  },
+  "curtain_misaligned": {
+   "label": "Light curtain misaligned or dirty",
+   "action": "tech",
+   "component": "safety"
+  },
+  "part_stuck_on_gripper": {
+   "label": "Carton stuck on the gripper or double feed at the stop",
+   "action": "act_remove_carton",
+   "component": "part"
+  },
+  "pallet_shifted": {
+   "label": "Pallet not at its stops",
+   "action": "act_reposition_pallet",
+   "component": "pallet station"
+  },
+  "stack_collapsed": {
+   "label": "Stack leaning or collapsed",
+   "action": "act_clear_stack",
+   "component": "pallet station"
+  },
+  "mechanical_damage": {
+   "label": "Mechanical damage after collision",
+   "action": "tech",
+   "component": "robot"
+  },
+  "drive_fault": {
+   "label": "Drive or motor fault",
+   "action": "tech",
+   "component": "robot"
+  },
+  "estop_channel_fault": {
+   "label": "Fault in the emergency stop circuit",
+   "action": "tech",
+   "component": "safety"
+  }
+ },
+ "checks": {
+  "look_carton_skew": {
+   "text": "Look through the fence at the infeed stop: is the carton crooked or not against the stop?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-101"
+   ],
+   "p_yes": {
+    "part_skewed": 0.9,
+    "carton_damaged": 0.15
+   },
+   "p_default": 0.05
+  },
+  "look_carton_top": {
+   "text": "Look at the carton top from outside: is it open, dented or wet?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-101",
+    "E-102"
+   ],
+   "p_yes": {
+    "carton_damaged": 0.9,
+    "part_skewed": 0.1
+   },
+   "p_default": 0.04
+  },
+  "listen_hiss": {
+   "text": "Standing outside the fence: do you hear a constant hissing from the gripper?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-101",
+    "E-102"
+   ],
+   "p_yes": {
+    "hose_leak": 0.85,
+    "cup_worn": 0.45
+   },
+   "p_default": 0.05
+  },
+  "look_cups": {
+   "text": "Inspect the sealing foam / cups: cracked, flattened or torn?",
+   "access": "inside_secured",
+   "min": 3,
+   "codes": [
+    "E-101",
+    "E-102"
+   ],
+   "p_yes": {
+    "cup_worn": 0.95
+   },
+   "p_default": 0.08
+  },
+  "look_upstream_jam": {
+   "text": "Walk along the feeding conveyor: are cartons jammed before the cell?",
+   "access": "outside",
+   "min": 1,
+   "codes": [
+    "E-201"
+   ],
+   "p_yes": {
+    "upstream_jam": 0.95
+   },
+   "p_default": 0.05
+  },
+  "look_upstream_run": {
+   "text": "Is the feeding conveyor or the machine before it standing still?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-201"
+   ],
+   "p_yes": {
+    "infeed_stopped": 0.95,
+    "upstream_jam": 0.3
+   },
+   "p_default": 0.05
+  },
+  "look_sensor_led": {
+   "text": "A carton is at the stop but the sensor light is off?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-201"
+   ],
+   "p_yes": {
+    "part_sensor": 0.9
+   },
+   "p_default": 0.03
+  },
+  "look_door": {
+   "text": "Is the door visibly not fully closed, or the latch not engaged?",
+   "access": "outside",
+   "min": 0.3,
+   "codes": [
+    "E-301"
+   ],
+   "p_yes": {
+    "door_not_latched": 0.92,
+    "door_switch_fault": 0.08
+   },
+   "p_default": 0.05
+  },
+  "panel_pallet_ack": {
+   "text": "Does the panel show 'pallet change not acknowledged'?",
+   "access": "panel",
+   "min": 0.2,
+   "codes": [
+    "E-302"
+   ],
+   "p_yes": {
+    "pallet_change_not_ack": 0.95
+   },
+   "p_default": 0.03
+  },
+  "look_curtain_object": {
+   "text": "Is something hanging or standing in the light curtain field (film, strap, pallet corner)?",
+   "access": "outside",
+   "min": 0.3,
+   "codes": [
+    "E-302"
+   ],
+   "p_yes": {
+    "object_in_curtain": 0.92
+   },
+   "p_default": 0.04
+  },
+  "look_gripper_part": {
+   "text": "Is a carton still hanging on the gripper, or are two cartons at the stop?",
+   "access": "outside",
+   "min": 0.3,
+   "codes": [
+    "E-401",
+    "E-103"
+   ],
+   "p_yes": {
+    "part_stuck_on_gripper": 0.9,
+    "part_sticks": 0.9
+   },
+   "p_default": 0.05
+  },
+  "look_pallet": {
+   "text": "Is the pallet off its stops?",
+   "access": "outside",
+   "min": 0.3,
+   "codes": [
+    "E-401"
+   ],
+   "p_yes": {
+    "pallet_shifted": 0.9,
+    "stack_collapsed": 0.2
+   },
+   "p_default": 0.04
+  },
+  "look_stack": {
+   "text": "Is the stack leaning or have cartons fallen?",
+   "access": "outside",
+   "min": 0.3,
+   "codes": [
+    "E-401"
+   ],
+   "p_yes": {
+    "stack_collapsed": 0.92,
+    "pallet_shifted": 0.3
+   },
+   "p_default": 0.04
+  },
+  "look_damage": {
+   "text": "Visible damage on gripper, robot or fence?",
+   "access": "outside",
+   "min": 0.5,
+   "codes": [
+    "E-401"
+   ],
+   "p_yes": {
+    "mechanical_damage": 0.85
+   },
+   "p_default": 0.03
+  }
+ },
+ "actions": {
+  "act_reset": {
+   "text": "Acknowledge the fault on the panel and start the cell.",
+   "access": "panel",
+   "role": "operator",
+   "min": 0.5
+  },
+  "act_air_supply": {
+   "text": "Check the compressed air shut-off valve and the pressure regulator at the service unit outside the fence; open the valve / report low plant pressure.",
+   "access": "outside",
+   "role": "operator",
+   "min": 2
+  },
+  "act_realign_carton": {
+   "text": "Push the carton square against the stop and side guide, or take it out.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 2
+  },
+  "act_remove_carton": {
+   "text": "Take the carton out of the cell and put it aside for inspection.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 2
+  },
+  "act_replace_cups": {
+   "text": "Replace the sealing foam / suction cups with the spare set from the cell cabinet.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 10,
+   "resets": "cups_cycles"
+  },
+  "act_clear_upstream": {
+   "text": "Clear the jam on the feeding conveyor (outside the cell).",
+   "access": "outside",
+   "role": "operator",
+   "min": 3
+  },
+  "act_restart_upstream": {
+   "text": "Restart the feeding conveyor / inform the upstream machine operator.",
+   "access": "outside",
+   "role": "operator",
+   "min": 2
+  },
+  "act_clean_sensor": {
+   "text": "Wipe the part sensor and its reflector at the stop with a dry cloth.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 3
+  },
+  "act_close_door": {
+   "text": "Close the door fully until the latch engages.",
+   "access": "outside",
+   "role": "operator",
+   "min": 0.5
+  },
+  "act_ack_pallet": {
+   "text": "Check that the new pallet is in place and nobody is in the station, then acknowledge the pallet change on the panel.",
+   "access": "panel",
+   "role": "operator",
+   "min": 0.5
+  },
+  "act_clear_curtain": {
+   "text": "Take the film or strap out of the protective field of the pallet station. The station stays stopped while the field is interrupted.",
+   "access": "outside",
+   "role": "operator",
+   "min": 1
+  },
+  "act_reposition_pallet": {
+   "text": "Push the pallet back against its stops.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 3
+  },
+  "act_clear_stack": {
+   "text": "Remove fallen cartons and restack or take the pallet out.",
+   "access": "inside_secured",
+   "role": "operator",
+   "min": 8
+  }
+ },
+ "params": {
+  "vacuum_switch_kpa": 45,
+  "cup_old_cycles": 150000,
+  "recent_program_change_cycles": 500,
+  "repeat_window_min": 60,
+  "escalate_repeats": 3,
+  "confident": 0.75,
+  "min_gain_bits": 0.03,
+  "fleet_weight": 0.3
+ }
+}

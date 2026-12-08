@@ -1,0 +1,17 @@
+{
+  "name": "robot-cell-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "description": "Optimus: enquiry -> cell concept -> variant programs -> stop diagnosis on one shared cell model",
+  "scripts": {
+    "start": "node server.mjs",
+    "seed": "node data/make-demo-data.mjs",
+    "test": "LOCAL_MODEL_OFF=1 node --test",
+    "coverage": "LOCAL_MODEL_OFF=1 node --test --experimental-test-coverage",
+    "night": "node night/shift.mjs",
+    "demo": "node demo.mjs",
+    "model": "llama-server -m \"$LOCAL_MODEL_GGUF\" --host 127.0.0.1 --port 8090 -c 4096 -ngl 99 --reasoning-budget 0 --jinja"
+  }
+}
